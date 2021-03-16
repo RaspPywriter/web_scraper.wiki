@@ -1,1 +1,1 @@
-Welcome to the web_scraper wiki!
+This is where I'm storing what I learned about the project as I went along. Once I had the data in Mongo, I wanted to work on querying that data. </br>
