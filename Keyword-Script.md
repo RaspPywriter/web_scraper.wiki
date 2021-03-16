@@ -9,6 +9,6 @@ number = db.jobs.find( {jobDesc : /.*python.*/i}).count()
 print('Python Count ' + number)
 
 This is what the output looks like:
-Queries for Key Words
+
 SQL Count 4170
 Python Count 2949
